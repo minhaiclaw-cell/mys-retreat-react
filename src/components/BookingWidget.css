@@ -1,0 +1,82 @@
+.booking-widget {
+  background: #f5f5f5;
+  padding: 40px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.booking-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.booking-form {
+  width: 100%;
+}
+
+.booking-fields {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.booking-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.booking-input {
+  padding: 14px 16px;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  font-size: 16px;
+  background: #ffffff;
+  color: #1a1a1a;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.booking-input:focus {
+  border-color: #1a1a1a;
+}
+
+.booking-dates {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.booking-date {
+  flex: 1;
+}
+
+.booking-separator {
+  font-size: 14px;
+  color: #666;
+}
+
+.booking-btn {
+  width: 100%;
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .booking-container {
+    padding: 0 24px;
+  }
+
+  .booking-fields {
+    grid-template-columns: 1fr;
+  }
+}

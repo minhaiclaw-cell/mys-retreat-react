@@ -1,0 +1,38 @@
+.amenities {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+.amenities-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.amenity-item {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #1a1a1a;
+  padding-left: 32px;
+  position: relative;
+}
+
+.amenity-item::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .amenities {
+    padding: 80px 0;
+  }
+
+  .amenities-list {
+    grid-template-columns: 1fr;
+  }
+}
