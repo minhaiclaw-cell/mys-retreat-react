@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mys-retreat-react/static/css/main.91a609e5.css",
+    "main.js": "/mys-retreat-react/static/js/main.81ab3dc2.js",
+    "index.html": "/mys-retreat-react/index.html",
+    "main.91a609e5.css.map": "/mys-retreat-react/static/css/main.91a609e5.css.map",
+    "main.81ab3dc2.js.map": "/mys-retreat-react/static/js/main.81ab3dc2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91a609e5.css",
+    "static/js/main.81ab3dc2.js"
+  ]
+}
